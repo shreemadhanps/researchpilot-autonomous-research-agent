@@ -22,3 +22,5 @@ traces/*.json
 *.iml
 .DS_Store
 Thumbs.db
+
+run-log.txt
