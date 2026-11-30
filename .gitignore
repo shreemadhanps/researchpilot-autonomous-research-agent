@@ -1,0 +1,24 @@
+# secrets
+.env
+backend/.env
+
+# backend
+backend/target/
+backend/data/
+*.mv.db
+*.trace.db
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# traces (keep folder + README, ignore generated runs)
+traces/*.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
